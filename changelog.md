@@ -57,6 +57,12 @@ event and must be recorded manually when they are made.
 
 <!-- automated-changelog -->
 
+<!-- changelog:pr-19:start -->
+- **Bump the github-actions group with 3 updates** ([#19](https://github.com/mickpletcher/prompt-repo/pull/19))
+  - Updated `.github/workflows/codeql.yml`.
+  - Updated `.github/workflows/markdownlint.yml`.
+<!-- changelog:pr-19:end -->
+
 <!-- changelog:pr-18:start -->
 - **Check hosted effects before context-pack branch publication** ([#18](https://github.com/mickpletcher/prompt-repo/pull/18))
   - Updated `prompts/project-governance/repository-ai-context-pack.md`.
